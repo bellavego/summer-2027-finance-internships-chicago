@@ -1,31 +1,31 @@
 # Summer 2027 Finance Internships in Chicago
 
-Summer 2027 finance internships still open in Chicago and the rest of Illinois, for current juniors (class of 2028): trading, investment banking, real estate and asset management. MBA and PhD programs are left out, and master's programs have their own section.
+Summer 2027 finance internships still open in Chicago and the rest of Illinois, for current juniors (class of 2028): trading, investment banking, real estate and asset management.
 
-**15 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-search).
+**15 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [Investment banking (1)](#investment-banking-1) · [Trading, hedge funds and quant (3)](#trading-hedge-funds-and-quant-3) · [Private equity, credit and venture (2)](#private-equity-credit-and-venture-2) · [Asset management and equity research (3)](#asset-management-and-equity-research-3) · [Real estate (6)](#real-estate-6)
-
-**Closing in the next 14 days (2 jobs)**
-
-- **Jan 8** · [2027 Summer Intern Equity Research (Buy Side) Chicago](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-closing) · CIBC · Chicago, IL
-- **Jan 8** · [Intern - Investments](https://www.bellavego.com/jobs/teachers-retirement-system-of-illinois-intern-investments-717a149?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-closing) · Teachers' Retirement System of Illinois · Chicago, IL
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-account).** Free account with Google, no card. You need it to apply.
 
 **Newest free jobs**
 
-- [Asset Management Intern (Summer 6/7/2027 - 8/13/2027)](https://www.bellavego.com/jobs/brookfield-properties-asset-management-intern-summer-6-7-2027-8-13-2027-8e6b69b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · Brookfield Properties · Chicago, IL · posted Dec 21
-- [2027 Summer Internship - Fixed Income](https://www.bellavego.com/jobs/harris-associates-2027-summer-internship-fixed-income-03aac3f?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · Harris Associates · Chicago, IL · posted Dec 18
-- [EIC Chicago Associate Broker Summer Intern](https://www.bellavego.com/jobs/cushman-wakefield-eic-chicago-associate-broker-summer-intern-250ffe9?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · Cushman & Wakefield · Chicago, IL · posted Dec 16
-- [Quantitative Research Intern (BS/MS) - Summer 2027](https://www.bellavego.com/jobs/imc-trading-quantitative-research-intern-bs-ms-summer-2027-6db1c07?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · IMC Trading · Chicago, IL · posted Dec 15
-- [2027 Summer Intern - Financial Institutions (Chicago)](https://www.bellavego.com/jobs/kbra-2027-summer-intern-financial-institutions-chicago-b75799a?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · KBRA · Chicago, IL · posted Dec 9
+- [Asset Management Intern (Summer 6/7/2027 - 8/13/2027)](https://www.bellavego.com/jobs/brookfield-properties-asset-management-intern-summer-6-7-2027-8-13-2027-8e6b69b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · Brookfield Properties · Chicago, IL · $47K yearly rate · posted Dec 21
+- [2027 Summer Internship - Fixed Income](https://www.bellavego.com/jobs/harris-associates-2027-summer-internship-fixed-income-03aac3f?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · Harris Associates · Chicago, IL · $100K yearly rate · posted Dec 18
+- [EIC Chicago Associate Broker Summer Intern](https://www.bellavego.com/jobs/cushman-wakefield-eic-chicago-associate-broker-summer-intern-250ffe9?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · Cushman & Wakefield · Chicago, IL · $42K-$50K yearly rate · posted Dec 16
+- [Quantitative Research Intern (BS/MS) - Summer 2027](https://www.bellavego.com/jobs/imc-trading-quantitative-research-intern-bs-ms-summer-2027-6db1c07?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · IMC Trading · Chicago, IL · $250K yearly rate · posted Dec 15
+- [2027 Summer Intern - Financial Institutions (Chicago)](https://www.bellavego.com/jobs/kbra-2027-summer-intern-financial-institutions-chicago-b75799a?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · KBRA · Chicago, IL · $54K yearly rate · posted Dec 9
 
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-new). Sign in with Google, no card.
+**Closing in the next 60 days (2 jobs)**
+
+- **Jan 8** · [2027 Summer Intern Equity Research (Buy Side) Chicago](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-closing) · CIBC · Chicago, IL
+- **Jan 8** · [Intern - Investments](https://www.bellavego.com/jobs/teachers-retirement-system-of-illinois-intern-investments-717a149?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-closing) · Teachers' Retirement System of Illinois · Chicago, IL · $33K-$62K yearly rate
+
+Jump to: [Investment banking (1)](#investment-banking-1) · [Trading, hedge funds and quant (3)](#trading-hedge-funds-and-quant-3) · [Private equity, credit and venture (2)](#private-equity-credit-and-venture-2) · [Asset management and equity research (3)](#asset-management-and-equity-research-3) · [Real estate (6)](#real-estate-6)
 
 **Closest lists:** [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
+
+MBA and PhD programs are left out, and master's programs have their own section.
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
 
@@ -35,7 +35,7 @@ Jump to: [Investment banking (1)](#investment-banking-1) · [Trading, hedge fund
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-chicago/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-chicago/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Investment banking (1)
 
@@ -108,4 +108,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-finance-internships-chicago/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-finance-internships-chicago/issues/new).
