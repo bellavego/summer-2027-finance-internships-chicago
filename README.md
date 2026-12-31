@@ -2,7 +2,7 @@
 
 Summer 2027 finance internships still open in Chicago and the rest of Illinois, for current juniors (class of 2028): trading, investment banking, real estate and asset management. MBA and PhD programs are left out, and master's programs have their own section.
 
-**15 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-search).
+**15 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-search).
 
 **Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
 
