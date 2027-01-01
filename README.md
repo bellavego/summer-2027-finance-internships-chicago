@@ -25,17 +25,11 @@ Jump to: [Investment banking (1)](#investment-banking-1) · [Trading, hedge fund
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
+
 MBA and PhD programs are left out, and master's programs have their own section.
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
-
-**18 open postings from 13 employers on our board**.
-
-**Employers with the most open roles:** Brookfield Properties (2), Harris Associates (2), IMC Trading (2), Illinois Housing Development Authority (2), KBRA (2). 15 postings state pay and 2 state a closing date.
-
-**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-chicago/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Investment banking (1)
 
@@ -84,6 +78,14 @@ MBA and PhD programs are left out, and master's programs have their own section.
 | [Harris Associates](https://www.bellavego.com/firms/harris-associates/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.firm) | [2027 Summer Internship - Private Wealth Management](https://www.bellavego.com/jobs/harris-associates-2027-summer-internship-private-wealth-management-fa0c410?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.role) | Chicago, IL | $62K | Dec 18 | [Apply](https://www.bellavego.com/jobs/harris-associates-2027-summer-internship-private-wealth-management-fa0c410?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.apply) |
 | [Baird](https://www.bellavego.com/firms/baird/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.firm) | [Internship - Private Wealth Management (Summer 2027)](https://www.bellavego.com/jobs/baird-internship-private-wealth-management-rockford-il-summer-2027-dbc4fc8?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.role) | Rockford, IL | $42K | Nov 12 | [Apply](https://www.bellavego.com/jobs/baird-internship-private-wealth-management-rockford-il-summer-2027-dbc4fc8?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.apply) |
 | [Corient](https://www.bellavego.com/firms/corient/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.firm) | [Wealth Management Intern (Summer 2027)](https://www.bellavego.com/jobs/corient-wealth-management-intern-summer-2027-chicago-4353016?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.role) | Chicago, IL |  | Aug 31 | [Apply](https://www.bellavego.com/jobs/corient-wealth-management-intern-summer-2027-chicago-4353016?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.apply) |
+
+## This list in numbers
+
+**18 open postings from 13 employers on our board**.
+
+**Employers with the most open roles:** Brookfield Properties (2), Harris Associates (2), IMC Trading (2), Illinois Housing Development Authority (2), KBRA (2). 15 postings state pay and 2 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-chicago/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
