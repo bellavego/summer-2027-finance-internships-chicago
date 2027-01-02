@@ -1,8 +1,10 @@
 # Summer 2027 Finance Internships in Chicago
 
+**As of January 2, 2027, 19 summer 2027 finance internships in Chicago are open and free to read here, at 14 employers, including Brookfield Properties (2), Harris Associates (2), Illinois Housing Development Authority (2), IMC Trading (2) and KBRA (2).** The next closing date is January 8, 2027, at CIBC and Teachers' Retirement System of Illinois.
+
 Summer 2027 finance internships still open in Chicago and the rest of Illinois, for current juniors (class of 2028): trading, investment banking, real estate and asset management.
 
-**19 jobs free to read.** Updated January 2, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-search).
+Updated once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -104,7 +106,7 @@ MBA and PhD programs are left out, and master's programs have their own section.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.trial). Free with a Google account, no card.
+A free account adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.trial). Free with a Google account, no card.
 
 ## Related lists
 
