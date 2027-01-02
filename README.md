@@ -2,9 +2,9 @@
 
 Summer 2027 finance internships still open in Chicago and the rest of Illinois, for current juniors (class of 2028): trading, investment banking, real estate and asset management.
 
-**18 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-search).
+**19 jobs free to read.** Updated January 2, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-account).** Free account with Google, no card. You need it to apply, and it shows the newest role here now ([title](#new-in-the-last-3-days-1)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-account).** Free account with Google, no card. You need it to apply.
 
 **Newest free jobs**
 
@@ -14,12 +14,13 @@ Summer 2027 finance internships still open in Chicago and the rest of Illinois, 
 - [Quantitative Research Intern (BS/MS) - Summer 2027](https://www.bellavego.com/jobs/imc-trading-quantitative-research-intern-bs-ms-summer-2027-6db1c07?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · IMC Trading · Chicago, IL · $250K yearly rate · posted Dec 15
 - [2027 Summer Intern - Financial Institutions (Chicago)](https://www.bellavego.com/jobs/kbra-2027-summer-intern-financial-institutions-chicago-b75799a?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-free) · KBRA · Chicago, IL · $54K yearly rate · posted Dec 9
 
-**Closing in the next 60 days (2 jobs)**
+**Closing in the next 14 days (3 jobs)**
 
 - **Jan 8** · [2027 Summer Intern Equity Research (Buy Side) Chicago](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-closing) · CIBC · Chicago, IL
 - **Jan 8** · [Intern - Investments](https://www.bellavego.com/jobs/teachers-retirement-system-of-illinois-intern-investments-717a149?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-closing) · Teachers' Retirement System of Illinois · Chicago, IL · $33K-$62K yearly rate
+- **Jan 14** · [Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://www.bellavego.com/jobs/bmo-capital-markets-governance-and-controls-analyst-summer-2027-co-op-internship-10-weeks-1795e45?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.top-closing) · BMO Capital Markets · Chicago, IL · $45K-$95K yearly rate
 
-Jump to: [Investment banking (1)](#investment-banking-1) · [Trading, hedge funds and quant (3)](#trading-hedge-funds-and-quant-3) · [Private equity, credit and venture (2)](#private-equity-credit-and-venture-2) · [Asset management and equity research (3)](#asset-management-and-equity-research-3) · [Real estate (6)](#real-estate-6) · [Wealth management (3)](#wealth-management-3) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+Jump to: [Investment banking (2)](#investment-banking-2) · [Trading, hedge funds and quant (3)](#trading-hedge-funds-and-quant-3) · [Private equity, credit and venture (2)](#private-equity-credit-and-venture-2) · [Asset management and equity research (3)](#asset-management-and-equity-research-3) · [Real estate (6)](#real-estate-6) · [Wealth management (3)](#wealth-management-3)
 
 **Closest lists:** [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago)
 
@@ -31,13 +32,12 @@ MBA and PhD programs are left out, and master's programs have their own section.
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
 
-## Investment banking (1)
+## Investment banking (2)
 
-| Employer | Role | Location | Posted | Link |
-|---|---|---|---|---|
-| First Analysis | [Investment banking intern / venture capital intern summer 2027](https://www.bellavego.com/jobs/first-analysis-investment-banking-intern-venture-capital-intern-summer-2027-25581a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.role) | Chicago, IL | Dec 3 | [Apply](https://www.bellavego.com/jobs/first-analysis-investment-banking-intern-venture-capital-intern-summer-2027-25581a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.apply) |
-
-**1 newer job in this section** opens to everyone within 3 days. With a free account you can apply now: [see it](#new-in-the-last-3-days-1).
+| Employer | Role | Location | Pay per year | Posted | Link |
+|---|---|---|---|---|---|
+| [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.firm) | [Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://www.bellavego.com/jobs/bmo-capital-markets-governance-and-controls-analyst-summer-2027-co-op-internship-10-weeks-1795e45?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.role) · **closes Jan 14** | Chicago, IL | $45K-$95K | Dec 30 | [Apply](https://www.bellavego.com/jobs/bmo-capital-markets-governance-and-controls-analyst-summer-2027-co-op-internship-10-weeks-1795e45?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.apply) |
+| First Analysis | [Investment banking intern / venture capital intern summer 2027](https://www.bellavego.com/jobs/first-analysis-investment-banking-intern-venture-capital-intern-summer-2027-25581a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.role) | Chicago, IL |  | Dec 3 | [Apply](https://www.bellavego.com/jobs/first-analysis-investment-banking-intern-venture-capital-intern-summer-2027-25581a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.apply) |
 
 ## Trading, hedge funds and quant (3)
 
@@ -81,19 +81,11 @@ MBA and PhD programs are left out, and master's programs have their own section.
 | [Baird](https://www.bellavego.com/firms/baird/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.firm) | [Internship - Private Wealth Management (Summer 2027)](https://www.bellavego.com/jobs/baird-internship-private-wealth-management-rockford-il-summer-2027-dbc4fc8?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.role) | Rockford, IL | $42K | Nov 12 | [Apply](https://www.bellavego.com/jobs/baird-internship-private-wealth-management-rockford-il-summer-2027-dbc4fc8?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.apply) |
 | [Corient](https://www.bellavego.com/firms/corient/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.firm) | [Wealth Management Intern (Summer 2027)](https://www.bellavego.com/jobs/corient-wealth-management-intern-summer-2027-chicago-4353016?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.role) | Chicago, IL |  | Aug 31 | [Apply](https://www.bellavego.com/jobs/corient-wealth-management-intern-summer-2027-chicago-4353016?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.apply) |
 
-## New in the last 3 days (1)
-
-These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
-
-| Role | Location | Link |
-|---|---|---|
-| Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks | Chicago, IL | [Opens Jan 2](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.locked) · [See it free](https://www.bellavego.com/sign-up?role=1795e45&utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-chicago&utm_content=summer-2027-finance-internships-chicago.locked-trial) |
-
 ## This list in numbers
 
 **19 open postings from 14 employers on our board**.
 
-**Employers with the most open roles:** Brookfield Properties (2), Harris Associates (2), IMC Trading (2), Illinois Housing Development Authority (2), KBRA (2). 15 postings state pay and 2 state a closing date.
+**Employers with the most open roles:** Brookfield Properties (2), Harris Associates (2), IMC Trading (2), Illinois Housing Development Authority (2), KBRA (2). 16 postings state pay and 3 state a closing date.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-chicago/issues/new?template=role.yml).
 
